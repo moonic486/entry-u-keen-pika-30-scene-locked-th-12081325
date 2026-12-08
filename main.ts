@@ -17,21 +17,21 @@ const SOUND =
 const TOOLS =
   "Midjourney v6.1 keyframes (--ar 16:9 --s 200 --seed 777 --cref milo.png); " +
   "Runway Gen-3 img2vid (10s 24fps m5, seed/scene); " +
-  "Resolve 19 (2048x858 24fps Rec.709); Reaper.";
+  "Resolve 19 (1920x1080 24fps Rec.709); Reaper.";
 
 const PROMPT =
   "[STYLE:painterly 2D wet night, #0B1D26+#E4572E][CHAR:LOCK][SCENE:n]" +
   "[ACTION][CAM][LIGHT:warm key][SOUND:LOCK][NEG:extra limbs, collar, size drift]";
 
 const WORKFLOW =
-  "milo.png sheet -> keyframes -> animate -> QC vs milo.png -> conform -> mix.";
+  "milo.png 3-view -> keyframes -> animate -> QC vs milo.png -> conform -> mix.";
 
 const SCENES = [
   "1 street: wide, rain, Milo hunched, neon puddles",
   "2 alley: medium, lantern reveal, red rim",
   "3 paw: close, paw lifts lantern, 3200K",
   "4 window: side, rain streaks, lantern reflection",
-  "5 glow: close, light blooms, eyes match",
+  "5 glow: close, lantern blooms, eyes match",
 ];
 
 const FORMULA = [

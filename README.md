@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d/moonic486/entry-u-keen-pika-30-scene-locked-th-12081325/rank.svg)](https://make.fun/bounty/u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d)
 [![reward](https://make.fun/badge/u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d/moonic486/entry-u-keen-pika-30-scene-locked-th-12081325/reward.svg)](https://make.fun/bounty/u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d?utm_source=github&utm_medium=readme&utm_campaign=u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d)
 
-A scene-locked production formula for **Milo the Orange Cat and the Rain Lantern**: one prompt template, one workflow, one tool chain with concrete settings, and a five-scene application from the first rainy street to the lantern's glow. The program writes the formula (991 characters, inside the 1–1000 character gate) to `/output/entry.txt`.
+A scene-locked production formula for **Milo the Orange Cat and the Rain Lantern**: one prompt template, one workflow, one tool chain with concrete settings, and a five-scene application from the first rainy street to the lantern's glow. The program writes the formula (995 characters, inside the 1–1000 character gate) to `/output/entry.txt`.
 
 **What it locks**
 
